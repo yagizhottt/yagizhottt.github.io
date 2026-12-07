@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CV58X94PUR.com.yagiz.mapflag"],
+        "components": [{ "/": "/m/*" }]
+      }
+    ]
+  }
+}
